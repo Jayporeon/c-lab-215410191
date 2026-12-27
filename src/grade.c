@@ -46,33 +46,14 @@ char grade_letter(int score)
 /* ===== Level 3:陣列 + 傳址 ===== */
 int count_pass(int a[], int n)
 {
-    int count = 0;
-    int i;
-
-    for (i = 0; i < n; i++) {
-        if (a[i] >= 60) {
-            count++;
-        }
-    }
-
-    return count;
+    /* TODO */
+    return 0;
 }
 
 void min_max(int a[], int n, int *min, int *max)
 {
-    int i;
-
-    *min = a[0];
-    *max = a[0];
-
-    for (i = 1; i < n; i++) {
-        if (a[i] < *min) {
-            *min = a[i];
-        }
-        if (a[i] > *max) {
-            *max = a[i];
-        }
-    }
+    /* TODO: 先令 *min = *max = a[0],再用迴圈更新
+     * 想一想:為什麼這裡要用 *min 而不是 min? */
 }
 
 /* ===== Level 4:傳值 vs 傳址 ===== */
@@ -87,21 +68,11 @@ void swap_by_value(int x, int y)
 
 void swap(int *x, int *y)
 {
-    int temp = *x;
-    *x = *y;
-    *y = temp;
+    /* TODO: 用指標交換兩個變數的值 */
 }
 
 /* ===== Level 5:泡沫排序 ===== */
 void bubble_sort(int a[], int n)
 {
-    int i, j;
-
-    for (i = 0; i < n; i++) {
-        for (j = 0; j < n - 1 - i; j++) {
-            if (a[j] > a[j + 1]) {
-                swap(&a[j], &a[j + 1]);
-            }
-        }
-    }
+    /* TODO: 兩層迴圈,相鄰兩數比較,前面比較大就呼叫 swap(&a[j], &a[j+1]) */
 }
