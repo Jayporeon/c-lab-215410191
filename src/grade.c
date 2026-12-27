@@ -12,7 +12,7 @@ int sum_scores(int a[], int n)
     int i;
 
     for (i = 0; i < n; i++) {
-        sum += a[i];
+        sum = sum + a[i];
     }
 
     return sum;
